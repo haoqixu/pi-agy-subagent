@@ -1,0 +1,21 @@
+{
+  "name": "pi-agy-subagent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Observable, persistent Antigravity (agy) subagents for Pi",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "bin": {
+    "agy-subagent": "./agy-subagent.ts"
+  },
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "scripts": {
+    "test": "node --test test/agy-subagent.test.ts"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}
